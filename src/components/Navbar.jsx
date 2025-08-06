@@ -17,7 +17,7 @@ const Navbar = ({ darkMode, setDarkMode }) => {
     try {
       const data = await searchMovies(query);
       if (data.results.length > 0) {
-        navigate(`/movie/${data.results[0].id}`);
+        navigate(`/search?query=${encodeURIComponent(query)}`);
       } else {
         toast.info('No movies found');
       }

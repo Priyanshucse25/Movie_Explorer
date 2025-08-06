@@ -5,7 +5,7 @@ import MovieDetails from './pages/MovieDetail';
 import Navbar from './components/Navbar';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
-
+import SearchResults from './pages/SearchResults';
 const App = () => {
   const [darkMode, setDarkMode] = useState(false);
 
@@ -15,6 +15,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/movie/:id" element={<MovieDetails />} />
+        <Route path="/search" element={<SearchResults />} />
       </Routes>
       <ToastContainer position="top-center" autoClose={3000} theme={darkMode ? 'dark' : 'light'} />
     </div>
@@ -22,3 +23,5 @@ const App = () => {
 };
 
 export default App;
+
+
